@@ -19,3 +19,4 @@ jobs:
         with:
           name: sky-sound-jar
           path: mod/build/libs/*.jar
+      - run: unzip -o '*mod*.zip' -d mod
