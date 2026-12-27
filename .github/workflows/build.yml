@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o SkySoundPrivate-mod-source.zip -d mod
+      - run: unzip -o '*mod*.zip' -d mod
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -19,4 +19,3 @@ jobs:
         with:
           name: sky-sound-jar
           path: mod/build/libs/*.jar
-      - run: unzip -o '*mod*.zip' -d mod
